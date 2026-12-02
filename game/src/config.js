@@ -1,0 +1,29 @@
+// NEON FREEWAY — tuning numbers for the night highway.
+// One place holds every magic number so the race can be retuned without hunting.
+export const STEP = 1 / 60;
+export const SEGMENT_LENGTH = 200;
+export const RUMBLE_LENGTH = 3;
+export const LANES = 3;
+export const ROAD_WIDTH = 2200;
+export const CAMERA_HEIGHT = 1050;
+export const FIELD_OF_VIEW = 100;
+export const CAMERA_DEPTH = 1 / Math.tan(((FIELD_OF_VIEW / 2) * Math.PI) / 180);
+export const DRAW_DISTANCE = 220;
+export const PLAYER_Z = CAMERA_HEIGHT * CAMERA_DEPTH;
+export const CENTRIFUGAL = 0.31;
+export const MAX_SPEED = 9200;
+export const NITRO_SPEED = 12600;
+export const ACCEL = MAX_SPEED / 4.5;
+export const BRAKE = -MAX_SPEED * 1.1;
+export const DECEL = -MAX_SPEED / 6;
+export const OFFROAD_DECEL = -MAX_SPEED / 1.4;
+export const OFFROAD_LIMIT = MAX_SPEED / 4;
+export const LAPS = 3;
+export const START_TIME = 75;
+export const LAP_BONUS_TIME = 30;
+export const TRAFFIC_COUNT = 10;
+export const NEAR_MISS_MIN_SPEED = 5600;
+export const NEAR_MISS_POINTS = 250;
+export const LAP_POINTS = 1000;
+export const WIDTH = 1280;
+export const HEIGHT = 720;
